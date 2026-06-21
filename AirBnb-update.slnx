@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="AirBnb-update.AppHost/AirBnb-update.AppHost.csproj" />
+  <Project Path="AirBnb-update.ServiceDefaults/AirBnb-update.ServiceDefaults.csproj" />
+  <Project Path="Api/Api.csproj" />
+  <Project Path="Aplicacion/Aplicacion.csproj" />
+  <Project Path="Dominio/Dominio.csproj" />
+  <Project Path="Infraestructura/Infraestructura.csproj" />
+</Solution>

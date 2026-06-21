@@ -1,0 +1,12 @@
+C:\Users\ASUS I7\Desktop\AirBnb-update\AirBnb-update.ServiceDefaults\bin\Debug\net10.0\AirBnb-update.ServiceDefaults.deps.json
+C:\Users\ASUS I7\Desktop\AirBnb-update\AirBnb-update.ServiceDefaults\bin\Debug\net10.0\AirBnb-update.ServiceDefaults.dll
+C:\Users\ASUS I7\Desktop\AirBnb-update\AirBnb-update.ServiceDefaults\bin\Debug\net10.0\AirBnb-update.ServiceDefaults.pdb
+C:\Users\ASUS I7\Desktop\AirBnb-update\AirBnb-update.ServiceDefaults\obj\Debug\net10.0\AirBnb-update.ServiceDefaults.csproj.AssemblyReference.cache
+C:\Users\ASUS I7\Desktop\AirBnb-update\AirBnb-update.ServiceDefaults\obj\Debug\net10.0\AirBnb-update.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS I7\Desktop\AirBnb-update\AirBnb-update.ServiceDefaults\obj\Debug\net10.0\AirBnb-update.ServiceDefaults.AssemblyInfoInputs.cache
+C:\Users\ASUS I7\Desktop\AirBnb-update\AirBnb-update.ServiceDefaults\obj\Debug\net10.0\AirBnb-update.ServiceDefaults.AssemblyInfo.cs
+C:\Users\ASUS I7\Desktop\AirBnb-update\AirBnb-update.ServiceDefaults\obj\Debug\net10.0\AirBnb-update.ServiceDefaults.csproj.CoreCompileInputs.cache
+C:\Users\ASUS I7\Desktop\AirBnb-update\AirBnb-update.ServiceDefaults\obj\Debug\net10.0\AirBnb-update.ServiceDefaults.dll
+C:\Users\ASUS I7\Desktop\AirBnb-update\AirBnb-update.ServiceDefaults\obj\Debug\net10.0\refint\AirBnb-update.ServiceDefaults.dll
+C:\Users\ASUS I7\Desktop\AirBnb-update\AirBnb-update.ServiceDefaults\obj\Debug\net10.0\AirBnb-update.ServiceDefaults.pdb
+C:\Users\ASUS I7\Desktop\AirBnb-update\AirBnb-update.ServiceDefaults\obj\Debug\net10.0\ref\AirBnb-update.ServiceDefaults.dll
