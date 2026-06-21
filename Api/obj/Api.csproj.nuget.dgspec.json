@@ -14,6 +14,7 @@
         "outputPath": "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\AirBnb-update.ServiceDefaults\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
+          "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\NuGet.Config",
           "C:\\Users\\ASUS I7\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
@@ -46,19 +47,19 @@
           "dependencies": {
             "Microsoft.Extensions.Http.Resilience": {
               "target": "Package",
-              "version": "[10.5.0, )"
+              "version": "[10.7.0, )"
             },
             "Microsoft.Extensions.ServiceDiscovery": {
               "target": "Package",
-              "version": "[10.5.0, )"
+              "version": "[10.7.0, )"
             },
             "OpenTelemetry.Exporter.OpenTelemetryProtocol": {
               "target": "Package",
-              "version": "[1.15.3, )"
+              "version": "[1.16.0, )"
             },
             "OpenTelemetry.Extensions.Hosting": {
               "target": "Package",
-              "version": "[1.15.3, )"
+              "version": "[1.16.0, )"
             },
             "OpenTelemetry.Instrumentation.AspNetCore": {
               "target": "Package",
@@ -520,6 +521,7 @@
         "outputPath": "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Api\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
+          "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\NuGet.Config",
           "C:\\Users\\ASUS I7\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
@@ -535,8 +537,8 @@
               "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\AirBnb-update.ServiceDefaults\\AirBnb-update.ServiceDefaults.csproj": {
                 "projectPath": "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\AirBnb-update.ServiceDefaults\\AirBnb-update.ServiceDefaults.csproj"
               },
-              "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Aplicacion\\Aplicacion.csproj": {
-                "projectPath": "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Aplicacion\\Aplicacion.csproj"
+              "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Aplicacion\\Aplicacion.csproj": {
+                "projectPath": "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Aplicacion\\Aplicacion.csproj"
               }
             }
           }
@@ -559,7 +561,7 @@
           "dependencies": {
             "Microsoft.AspNetCore.OpenApi": {
               "target": "Package",
-              "version": "[10.0.5, )"
+              "version": "[10.0.9, )"
             }
           },
           "imports": [
@@ -999,16 +1001,17 @@
         }
       }
     },
-    "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Aplicacion\\Aplicacion.csproj": {
+    "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Aplicacion\\Aplicacion.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Aplicacion\\Aplicacion.csproj",
+        "projectUniqueName": "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Aplicacion\\Aplicacion.csproj",
         "projectName": "Aplicacion",
-        "projectPath": "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Aplicacion\\Aplicacion.csproj",
+        "projectPath": "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Aplicacion\\Aplicacion.csproj",
         "packagesPath": "C:\\Users\\ASUS I7\\.nuget\\packages\\",
-        "outputPath": "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Aplicacion\\obj\\",
+        "outputPath": "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Aplicacion\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
+          "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\NuGet.Config",
           "C:\\Users\\ASUS I7\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
@@ -1021,8 +1024,8 @@
           "net10.0": {
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Dominio\\Dominio.csproj": {
-                "projectPath": "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Dominio\\Dominio.csproj"
+              "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Dominio\\Dominio.csproj": {
+                "projectPath": "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Dominio\\Dominio.csproj"
               }
             }
           }
@@ -1336,16 +1339,17 @@
         }
       }
     },
-    "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Dominio\\Dominio.csproj": {
+    "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Dominio\\Dominio.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Dominio\\Dominio.csproj",
+        "projectUniqueName": "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Dominio\\Dominio.csproj",
         "projectName": "Dominio",
-        "projectPath": "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Dominio\\Dominio.csproj",
+        "projectPath": "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Dominio\\Dominio.csproj",
         "packagesPath": "C:\\Users\\ASUS I7\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Dominio\\obj\\",
+        "outputPath": "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Dominio\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
+          "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\NuGet.Config",
           "C:\\Users\\ASUS I7\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [

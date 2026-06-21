@@ -11,19 +11,19 @@ using System;
 using System.Reflection;
 
 [assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("9f2106b1-a54f-4c50-b848-f6a88d731ba0")]
-[assembly: System.Reflection.AssemblyMetadata("dcpclipath", ("C:\\Users\\ASUS I7\\.nuget\\packages\\aspire.hosting.orchestration.win-x64\\13.3.5\\tool" +
+[assembly: System.Reflection.AssemblyMetadata("dcpclipath", ("C:\\Users\\ASUS I7\\.nuget\\packages\\aspire.hosting.orchestration.win-x64\\13.4.6\\tool" +
     "s\\dcp.exe"))]
-[assembly: System.Reflection.AssemblyMetadata("dcpextensionpaths", ("C:\\Users\\ASUS I7\\.nuget\\packages\\aspire.hosting.orchestration.win-x64\\13.3.5\\tool" +
+[assembly: System.Reflection.AssemblyMetadata("dcpextensionpaths", ("C:\\Users\\ASUS I7\\.nuget\\packages\\aspire.hosting.orchestration.win-x64\\13.4.6\\tool" +
     "s\\ext\\"))]
 [assembly: System.Reflection.AssemblyMetadata("apphostprojectpath", "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\AirBnb-update.AppHost")]
 [assembly: System.Reflection.AssemblyMetadata("apphostprojectname", "AirBnb-update.AppHost.csproj")]
-[assembly: System.Reflection.AssemblyMetadata("aspiredashboardpath", ("C:\\Users\\ASUS I7\\.nuget\\packages\\aspire.dashboard.sdk.win-x64\\13.3.5\\tools\\Aspire" +
+[assembly: System.Reflection.AssemblyMetadata("aspiredashboardpath", ("C:\\Users\\ASUS I7\\.nuget\\packages\\aspire.dashboard.sdk.win-x64\\13.4.6\\tools\\Aspire" +
     ".Dashboard.exe"))]
 [assembly: System.Reflection.AssemblyMetadataAttribute("apphostprojectbaseintermediateoutputpath", "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\AirBnb-update.AppHost\\obj\\")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("AirBnb-update.AppHost")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ebd1430acf59fb32eb915cfb762fcec3eb06d1b4")]
 [assembly: System.Reflection.AssemblyProductAttribute("AirBnb-update.AppHost")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AirBnb-update.AppHost")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

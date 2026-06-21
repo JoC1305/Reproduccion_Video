@@ -1,19 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\AirBnb-update.AppHost\\AirBnb-update.AppHost.csproj": {}
+    "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\AirBnb-update.AppHost\\AirBnb-update.AppHost.csproj": {}
   },
   "projects": {
-    "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\AirBnb-update.AppHost\\AirBnb-update.AppHost.csproj": {
+    "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\AirBnb-update.AppHost\\AirBnb-update.AppHost.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\AirBnb-update.AppHost\\AirBnb-update.AppHost.csproj",
+        "projectUniqueName": "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\AirBnb-update.AppHost\\AirBnb-update.AppHost.csproj",
         "projectName": "AirBnb-update.AppHost",
-        "projectPath": "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\AirBnb-update.AppHost\\AirBnb-update.AppHost.csproj",
+        "projectPath": "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\AirBnb-update.AppHost\\AirBnb-update.AppHost.csproj",
         "packagesPath": "C:\\Users\\ASUS I7\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\AirBnb-update.AppHost\\obj\\",
+        "outputPath": "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\AirBnb-update.AppHost\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
+          "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\NuGet.Config",
           "C:\\Users\\ASUS I7\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
@@ -46,18 +47,22 @@
           "dependencies": {
             "Aspire.Dashboard.Sdk.win-x64": {
               "target": "Package",
-              "version": "[13.3.5, )",
+              "version": "[13.4.6, )",
               "autoReferenced": true
             },
             "Aspire.Hosting.AppHost": {
               "target": "Package",
-              "version": "[13.3.5, )",
+              "version": "[13.4.6, )",
               "autoReferenced": true
             },
             "Aspire.Hosting.Orchestration.win-x64": {
               "target": "Package",
-              "version": "[13.3.5, )",
+              "version": "[13.4.6, )",
               "autoReferenced": true
+            },
+            "Aspire.Hosting.PostgreSQL": {
+              "target": "Package",
+              "version": "[13.4.6, )"
             }
           },
           "imports": [

@@ -13,13 +13,14 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Dominio\\Dominio.csproj",
+      "projectUniqueName": "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Dominio\\Dominio.csproj",
       "projectName": "Dominio",
-      "projectPath": "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Dominio\\Dominio.csproj",
+      "projectPath": "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Dominio\\Dominio.csproj",
       "packagesPath": "C:\\Users\\ASUS I7\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Dominio\\obj\\",
+      "outputPath": "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Dominio\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
+        "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\NuGet.Config",
         "C:\\Users\\ASUS I7\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
