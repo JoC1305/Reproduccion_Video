@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\AirBnb-update.ServiceDefaults\\AirBnb-update.ServiceDefaults.csproj": {}
+    "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\AirBnb-update.ServiceDefaults\\AirBnb-update.ServiceDefaults.csproj": {}
   },
   "projects": {
-    "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\AirBnb-update.ServiceDefaults\\AirBnb-update.ServiceDefaults.csproj": {
+    "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\AirBnb-update.ServiceDefaults\\AirBnb-update.ServiceDefaults.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\AirBnb-update.ServiceDefaults\\AirBnb-update.ServiceDefaults.csproj",
+        "projectUniqueName": "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\AirBnb-update.ServiceDefaults\\AirBnb-update.ServiceDefaults.csproj",
         "projectName": "AirBnb-update.ServiceDefaults",
-        "projectPath": "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\AirBnb-update.ServiceDefaults\\AirBnb-update.ServiceDefaults.csproj",
+        "projectPath": "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\AirBnb-update.ServiceDefaults\\AirBnb-update.ServiceDefaults.csproj",
         "packagesPath": "C:\\Users\\ASUS I7\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\AirBnb-update.ServiceDefaults\\obj\\",
+        "outputPath": "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\AirBnb-update.ServiceDefaults\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\NuGet.Config",
+          "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\NuGet.Config",
           "C:\\Users\\ASUS I7\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [

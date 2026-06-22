@@ -61,3 +61,8 @@ C:\Users\ASUS I7\Desktop\AirBnb-update\Api\obj\Debug\net10.0\Api.genruntimeconfi
 C:\Users\ASUS I7\Desktop\AirBnb-update\Api\obj\Debug\net10.0\ref\Api.dll
 c:\Users\ASUS I7\Desktop\AirBnb-update\Api\bin\Debug\net10.0\Infraestructura.dll
 c:\Users\ASUS I7\Desktop\AirBnb-update\Api\bin\Debug\net10.0\Infraestructura.pdb
+c:\Users\ASUS I7\Desktop\AirBnb-update\Api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+c:\Users\ASUS I7\Desktop\AirBnb-update\Api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+c:\Users\ASUS I7\Desktop\AirBnb-update\Api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+c:\Users\ASUS I7\Desktop\AirBnb-update\Api\bin\Debug\net10.0\Npgsql.dll
+c:\Users\ASUS I7\Desktop\AirBnb-update\Api\bin\Debug\net10.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll

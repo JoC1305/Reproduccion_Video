@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "KfvxtVzMOX4=",
+  "dgSpecHash": "aUTaJpxOXvo=",
   "success": true,
-  "projectFilePath": "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\AirBnb-update.ServiceDefaults\\AirBnb-update.ServiceDefaults.csproj",
+  "projectFilePath": "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\AirBnb-update.ServiceDefaults\\AirBnb-update.ServiceDefaults.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\ASUS I7\\.nuget\\packages\\microsoft.extensions.ambientmetadata.application\\10.7.0\\microsoft.extensions.ambientmetadata.application.10.7.0.nupkg.sha512",
     "C:\\Users\\ASUS I7\\.nuget\\packages\\microsoft.extensions.compliance.abstractions\\10.7.0\\microsoft.extensions.compliance.abstractions.10.7.0.nupkg.sha512",

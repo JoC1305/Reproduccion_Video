@@ -23,7 +23,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AirBnb-update.AppHost")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a3cb994e9292050da38e3f0cf19155b684267070")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9866c955ee2d8099429f43b506f2f19394d60ee7")]
 [assembly: System.Reflection.AssemblyProductAttribute("AirBnb-update.AppHost")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AirBnb-update.AppHost")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

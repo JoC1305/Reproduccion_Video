@@ -1,6 +1,7 @@
 using Aplicacion.Departamento.Queries;
 using Dominio;
 using Infraestructura;
+using Infraestructura.Data;
 using Infraestructura.Data.Repository;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -19,6 +20,19 @@ var app = builder.Build();
 if (app.Environment.IsDevelopment())
 {
     app.MapOpenApi();
+    using var scope = app.Services.CreateScope();
+    var dbContext = scope.ServiceProvider.GetRequiredService<ContextoAplicacion>();
+    dbContext.Database.EnsureDeleted();
+    dbContext.Database.EnsureCreated();
+    if (!dbContext.Departamentos.Any())
+    {
+        dbContext.Departamentos.AddRange(
+            new Dominio.Departamento {Nombre = "Departamento 1"},
+            new Dominio.Departamento {Nombre = "Departamento 2"},
+            new Dominio.Departamento {Nombre = "Departamento 3"}
+            );
+        dbContext.SaveChanges();
+    }
 }
 
 app.MapGet(
