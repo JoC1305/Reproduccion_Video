@@ -1,7 +1,7 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Infraestructura\\Infraestructura.csproj": {}
+    "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Infraestructura\\Infraestructura.csproj": {}
   },
   "projects": {
     "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Aplicacion\\Aplicacion.csproj": {
@@ -676,17 +676,17 @@
         }
       }
     },
-    "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Infraestructura\\Infraestructura.csproj": {
+    "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Infraestructura\\Infraestructura.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Infraestructura\\Infraestructura.csproj",
+        "projectUniqueName": "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Infraestructura\\Infraestructura.csproj",
         "projectName": "Infraestructura",
-        "projectPath": "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Infraestructura\\Infraestructura.csproj",
+        "projectPath": "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Infraestructura\\Infraestructura.csproj",
         "packagesPath": "C:\\Users\\ASUS I7\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Infraestructura\\obj\\",
+        "outputPath": "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\Infraestructura\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\NuGet.Config",
+          "c:\\Users\\ASUS I7\\Desktop\\AirBnb-update\\NuGet.Config",
           "C:\\Users\\ASUS I7\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
@@ -720,6 +720,12 @@
       "frameworks": {
         "net10.0": {
           "targetAlias": "net10.0",
+          "dependencies": {
+            "Npgsql.EntityFrameworkCore.PostgreSQL": {
+              "target": "Package",
+              "version": "[10.0.2, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",

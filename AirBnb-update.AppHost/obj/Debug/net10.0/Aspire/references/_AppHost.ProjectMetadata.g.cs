@@ -17,5 +17,5 @@ public class AirBnb_update_AppHost
     /// <summary>
     /// The path to the Aspire Host project.
     /// </summary>
-    public static string ProjectPath => """C:\Users\ASUS I7\Desktop\AirBnb-update\AirBnb-update.AppHost""";
+    public static string ProjectPath => """c:\Users\ASUS I7\Desktop\AirBnb-update\AirBnb-update.AppHost""";
 }

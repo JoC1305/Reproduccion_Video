@@ -12,5 +12,6 @@
   <ItemGroup>
     <ProjectReference Include="..\Aplicacion\Aplicacion.csproj" />
     <ProjectReference Include="..\AirBnb-update.ServiceDefaults\AirBnb-update.ServiceDefaults.csproj" />
+    <ProjectReference Include="..\Infraestructura\Infraestructura.csproj" />
   </ItemGroup>
 </Project>
