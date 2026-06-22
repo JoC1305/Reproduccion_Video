@@ -8,6 +8,7 @@ var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
+//builder.AddServiceDefaults();
 builder.Services.AddOpenApi();
 
 builder.Services.AgregarInfraestructura();
@@ -28,10 +29,10 @@ if (app.Environment.IsDevelopment())
     if (!dbContext.Departamentos.Any())
     {
         dbContext.Departamentos.AddRange(
-            new Dominio.Departamento {Nombre = "Departamento 1"},
-            new Dominio.Departamento {Nombre = "Departamento 2"},
-            new Dominio.Departamento {Nombre = "Departamento 3"}
-            );
+            new Dominio.Departamento { Nombre = new Nombre("Departamento 1") },
+            new Dominio.Departamento { Nombre = new Nombre("Departamento 2") },
+            new Dominio.Departamento { Nombre = new Nombre("Departamento 3") }
+        );
         dbContext.SaveChanges();
     }
 }

@@ -23,7 +23,7 @@ public class DepartamentoGetById : IDepartamentoGetById
         {
             return null;
         }
-        return new DepartamentoGetByIdDto(departamentos.Id, departamentos.Nombre);
+        return new DepartamentoGetByIdDto(departamentos.Id, departamentos.Nombre.Valor);
     }
 }
 

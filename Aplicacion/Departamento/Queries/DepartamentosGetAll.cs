@@ -19,7 +19,7 @@ public class DepartamentoGetAll : IDepartamentoGetAll
     public async Task<IList<DepartamentoGetAllDto>> Ejecutar()
     {
         var departamentos = await _departamentoRepositorio.ObtenerTodosAsync();
-        return departamentos.Select(d => new DepartamentoGetAllDto(d.Id, d.Nombre)).ToList();
+        return departamentos.Select(d => new DepartamentoGetAllDto(d.Id, d.Nombre.Valor)).ToList();
     }
 }
 

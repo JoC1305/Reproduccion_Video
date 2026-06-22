@@ -9,4 +9,10 @@ public class ContextoAplicacion : DbContext
     :base(options){}
 
     public DbSet<Departamento> Departamentos { get; set; }
+
+    protected override void OnModelCreating(ModelBuilder modelBuilder)
+    {
+        base.OnModelCreating(modelBuilder);
+        modelBuilder.ApplyConfigurationsFromAssembly(typeof(ContextoAplicacion).Assembly);
+    }
 }
