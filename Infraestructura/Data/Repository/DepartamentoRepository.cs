@@ -16,23 +16,30 @@ public class DepartamentoRepository : IDepartamentoRepositorio
         return await _contexto.Departamentos.ToListAsync();
     }
 
-    public Task<Departamento?> ObtenerPorIdAsync(int id)
+    public async Task<Departamento?> ObtenerPorIdAsync(int id)
     {
-        throw new NotImplementedException();
+        return await _contexto.Departamentos.FindAsync(id);
     }
 
-    public Task AgregarAsync(Departamento departamento)
+    public async Task AgregarAsync(Departamento departamento)
     {
-        throw new NotImplementedException();
+        await _contexto.Departamentos.AddAsync(departamento);
+        await _contexto.SaveChangesAsync();
     }
 
-    public Task ActualizarAsync(Departamento departamento)
+    public async Task ActualizarAsync(Departamento departamento)
     {
-        throw new NotImplementedException();
+        _contexto.Departamentos.Update(departamento);
+        await _contexto.SaveChangesAsync();
     }
 
-    public Task EliminarAsync(int id)
+    public async Task EliminarAsync(int id)
     {
-        throw new NotImplementedException();
+        var departamento = await _contexto.Departamentos.FindAsync(id);
+        if (departamento != null)
+        {
+            _contexto.Departamentos.Remove(departamento);
+            await _contexto.SaveChangesAsync();
+        }
     }
 }
