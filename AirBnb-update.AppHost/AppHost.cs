@@ -6,7 +6,7 @@ dbserver.WithPgAdmin(options =>
     options.WithHostPort(5555).WithLifetime(ContainerLifetime.Persistent)
 );
 
-var db = dbserver.AddDatabase("AgromarketFCVT");
+var db = dbserver.AddDatabase("AbnbDb");
 
 builder.AddProject<Projects.Api>("Api").WithExternalHttpEndpoints().WithReference(db).WaitFor(db);
 

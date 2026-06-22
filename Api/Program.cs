@@ -1,5 +1,6 @@
 using Aplicacion.Departamento.Queries;
 using Dominio;
+using Infraestructura;
 using Infraestructura.Data.Repository;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -8,9 +9,9 @@ var builder = WebApplication.CreateBuilder(args);
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
 
-builder.Services.AddScoped<IDepartamentoGetAll, DepartamentoGetAll>();
+builder.Services.AgregarInfraestructura();
 
-builder.Services.AddScoped<IDepartamentoRepositorio, DepartamentoRepository>();
+builder.Services.AddScoped<IDepartamentoGetAll, DepartamentoGetAll>();
 
 var app = builder.Build();
 
